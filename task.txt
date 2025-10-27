@@ -1,0 +1,21 @@
+Build SQL fluency—especially around JOINs—by implementing a small analytics project from scratch: model a simple “Orders & Customers” domain, load sample data, and answer real questions with performant, well-structured queries.
+
+Goals / Outcomes
+Understand inner/left/right/full joins and when to use each.
+
+Be able to combine 3–5 tables with filters, grouping, and window functions.
+
+Produce a small but complete deliverable: schema + sample data + a set of queries + a short readme of findings.
+
+Proposed Mini-Project: “CoffeeCo Orders Analytics”
+Tables
+
+customers(customer_id PK, name, email, country, created_at)
+
+orders(order_id PK, customer_id FK→customers, order_date, status, total_amount)
+
+order_items(order_item_id PK, order_id FK→orders, product_id FK→products, qty, unit_price)
+
+products(product_id PK, name, category)
+
+payments(payment_id PK, order_id FK→orders, paid_at, method, amount)
